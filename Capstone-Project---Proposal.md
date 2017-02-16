@@ -1,4 +1,4 @@
-# Capstone Project Proposal
+
 Alexsandra Guerra
 Springboard Python Data Science Intensive
 Winter 2016
